@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Introduce dos fracciones</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="estilos.css"/>
+    </head>
+    <body>
+        <h1>Introduce dos fracciones</h1>
+        <form method="post" action="calcularFraccion">
+            <p>Primera fracción: </p>
+            <span class="fraccion">
+                <span class="numerador"><input type="number" name="numerador1" id="numerador1" required="required" /></span>
+                <span class="denominador"><input type="number" name="denominador1" id="denominador1" required="required" /></span>
+            </span>
+            <p>Segunda fracción: </p>
+            <span class="fraccion">
+                <span class="numerador"><input type="number" name="numerador2" id="numerador2" required="required" /></span>
+                <span class="denominador"><input type="number" name="denominador2" id="denominador2" required="required" /></span>
+            </span><br /><br />
+            <input type="radio" value="suma" name="operacion" id="suma" required="required" checked="checked"/> <label for="suma">Suma</label>
+            <input type="radio" value="resta" name="operacion" id="resta" required="required" /> <label for="resta">Resta</label>
+            <input type="radio" value="multiplicacion" name="operacion" id="multiplicacion" required="required" /> <label for="multiplicacion">Multiplicación</label>
+            <input type="radio" value="division" name="operacion" id="division" required="required" /> <label for="division">División</label><br /><br />
+            <input type="submit" value="Calcular" />
+        </form>
+    </body>
+</html>

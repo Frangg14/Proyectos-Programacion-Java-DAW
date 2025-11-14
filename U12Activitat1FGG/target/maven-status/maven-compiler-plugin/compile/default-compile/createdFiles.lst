@@ -1,0 +1,7 @@
+controlador\addVaixell.class
+modelo\Iot.class
+modelo\Vaixell.class
+controlador\calcularLloguer.class
+modelo\Esportiva.class
+modelo\Veler.class
+modelo\Lloguer.class

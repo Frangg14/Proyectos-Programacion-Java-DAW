@@ -1,0 +1,29 @@
+.alerta{
+    color: red;
+}
+.fracciones{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.fraccion {
+    display: inline-block;
+    text-align: center;
+}
+.fraccion, .numerador, .denominador {
+    padding-left: 2px;
+    padding-right: 2px;
+    font-size: 12px;
+}
+
+.numerador{
+    display:block;
+    margin-bottom: .5em;
+}
+.denominador{
+    padding-top: .5em;
+    border-top: 1px solid black;
+    display: block;
+}
+
+

@@ -1,0 +1,105 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Currificacio",
+            "request": "launch",
+            "mainClass": "Currificacio",
+            "projectName": "resolts_28f15b66"
+        },
+        {
+            "type": "java",
+            "name": "Launch Ciutats",
+            "request": "launch",
+            "mainClass": "Ciutats",
+            "projectName": "resolts_28f15b66"
+        },
+        {
+            "type": "java",
+            "name": "Launch ReferenciaMetodes2",
+            "request": "launch",
+            "mainClass": "ReferenciaMetodes2",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch ReferenciaMetodes",
+            "request": "launch",
+            "mainClass": "ReferenciaMetodes",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Proveidors",
+            "request": "launch",
+            "mainClass": "Proveidors",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Funciones2",
+            "request": "launch",
+            "mainClass": "Funciones2",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Funciones",
+            "request": "launch",
+            "mainClass": "Funciones",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Consumidors2",
+            "request": "launch",
+            "mainClass": "Consumidors2",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Consumidors",
+            "request": "launch",
+            "mainClass": "Consumidors",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Predicats",
+            "request": "launch",
+            "mainClass": "Predicats",
+            "projectName": "resolts_56c5a66e"
+        },
+        {
+            "type": "java",
+            "name": "Launch Ciutats",
+            "request": "launch",
+            "mainClass": "Ciutats",
+            "projectName": "resolts_c356625e"
+        },
+        {
+            "name": "(gdb) Iniciar",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "Escriba el nombre del programa; por ejemplo, ${workspaceFolder}/a.exe.",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/path/to/gdb",
+            "setupCommands": [
+                {
+                    "description": "Habilitar la impresión con sangría para gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <title>Afegir persona</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            input{
+                display:block;
+            }
+            #afegir{
+                margin-block: 1em;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Afegir persona</h1>
+        <form method="POST" action="AddPersona">
+            <label for="nom">Nom: </label>
+            <input type="text" id="nom" name="nom" required="required" autofocus="autofocus" />
+            <label for="cognoms">Cognoms: </label>
+            <input type="text" id="cognoms" name="cognoms" required="required" />
+            <label for="naixement">Data naixement: </label>
+            <input type="date" id="naixement" name="naixement" required="required" />
+            <input type="submit" name="afegir" id="afegir" value="Afegir" />
+        </form>
+    </body>
+</html>
